@@ -1,0 +1,8 @@
+# Reemplazar coma por punto y pasar a numérico
+data$`Cantidad de Ejemplares` <- as.numeric(gsub(",", ".", data$`Cantidad de Ejemplares`))
+data$`Largo Aprox en metros` <- as.numeric(gsub(",", ".", data$`Largo Aprox en metros`))
+data$`Peso Aprox en kilos` <- as.numeric(gsub(",", ".", data$`Peso Aprox en kilos`))
+data$latMinutos <- as.numeric(gsub(",", ".", data$latMinutos))
+data$latSegundos <- as.numeric(gsub(",", ".", data$latSegundos))
+data$lonMinutos <- as.numeric(gsub(",", ".", data$lonMinutos))
+data$lonSegundos <- as.numeric(gsub(",", ".", data$lonSegundos))
